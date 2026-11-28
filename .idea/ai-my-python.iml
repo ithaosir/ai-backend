@@ -3,7 +3,9 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$/ai-my-python">
       <sourceFolder url="file://$MODULE_DIR$/ai-my-python/src" />
+      <excludeFolder url="file://$MODULE_DIR$/ai-my-python/.venv" />
     </content>
+    <orderEntry type="jdk" jdkName="D:\ai-code\ai-code-backend\ai-my-python\.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
