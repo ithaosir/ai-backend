@@ -7,7 +7,12 @@ authors = [
     { name = "yanwenhao", email = "15903597447@163.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "openai>=3.60.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.55.0",
+]
 
 [project.scripts]
 ai-my-python = "ai_my_python:main"
